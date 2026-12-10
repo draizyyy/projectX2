@@ -8,7 +8,7 @@ class FileIndex {
 private:
     using Paths = std::shared_ptr<PathCollection>;
     std::unique_ptr<IDict<std::string, Paths>> index_ = MakeDict<std::string, Paths>();
-
+//make dict должен не зависеть от treedict
 public:
     void Add(const std::string& name, const AbsPath& path) {
         auto entry = index_->Find(name);
