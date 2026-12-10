@@ -1,71 +1,39 @@
 #pragma once
-
-#include "index_entry.h"
+#include "tree_lib/tree_dict.h"
+#include "path_collection.h"
+#include <string>
+#include <memory>
 
 class FileIndex {
 private:
-    TernaryTree<IndexEntry> index_;
+    using Paths = std::shared_ptr<PathCollection>;
+    std::unique_ptr<IDict<std::string, Paths>> index_ = MakeDict<std::string, Paths>();
 
 public:
-    void Add(
-        const std::string& name,
-        const std::string& path
-    ) {
-        auto entry = index_.Find({name, nullptr});
-
+    void Add(const std::string& name, const AbsPath& path) {
+        auto entry = index_->Find(name);
         if (entry) {
-            entry->paths->Insert(path);
+            (*entry)->Insert(path);
         } else {
-            auto paths = std::make_shared<TernaryTree<std::string>>();
-
+            auto paths = std::make_shared<PathCollection>();
             paths->Insert(path);
-
-            index_.Insert({name, paths});
+            index_->Insert(name, paths);
         }
     }
 
-    bool Remove(
-        const std::string& name,
-        const std::string& path
-    ) {
-        auto entry = index_.Find({name, nullptr});
-
-        if (!entry) {
-            return false;
-        }
-
-        if (!entry->paths->Remove(path)) {
-            return false;
-        }
-
-        if (entry->paths->empty()) {
-            index_.Remove({name, nullptr});
-        }
-
+    bool Remove(const std::string& name, const AbsPath& path) {
+        auto entry = index_->Find(name);
+        if (!entry || !(*entry)->Remove(path)) return false;
+        if ((*entry)->empty()) index_->Remove(name);
         return true;
     }
 
-    std::shared_ptr<const TernaryTree<std::string>> Find(
-        const std::string& name
-    ) const {
-        auto entry = index_.Find({name, nullptr});
-
-        if (!entry) {
-            return nullptr;
-        }
-
-        return entry->paths;
+    std::shared_ptr<const PathCollection> Find(const std::string& name) const {
+        auto entry = index_->Find(name);
+        return entry ? *entry : nullptr;
     }
 
-    void Clear() {
-        index_ = TernaryTree<IndexEntry>();
-    }
-
-    std::size_t GetCount() const {
-        return index_.size();
-    }
-
-    bool IsEmpty() const {
-        return index_.empty();
-    }
+    void Clear() { index_->Clear(); }
+    std::size_t GetCount() const { return index_->size(); }
+    bool IsEmpty() const { return index_->empty(); }
 };

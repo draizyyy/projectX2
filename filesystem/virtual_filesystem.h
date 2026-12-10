@@ -102,9 +102,15 @@ public:
         parent->AddDirectory(directory);
     }
 
-    void AttachFile(const std::string& path, const std::filesystem::path& real_path) {
+    void AttachFile(const std::string& path,
+                const std::filesystem::path& real_path,
+                std::optional<std::string> name = std::nullopt) {
         auto parent = GetDirectory(path);
         auto file = std::make_shared<VirtualFile>(real_path);
+
+        if (name) {
+            file->Rename(*name);
+        }
 
         parent->AddFile(file);
         index_dirty_ = true;
@@ -204,7 +210,7 @@ public:
         index_dirty_ = false;
     }
 
-    std::shared_ptr<const TernaryTree<std::string>> SearchIndexed(
+    std::shared_ptr<const PathCollection> SearchIndexed(
         const std::string& name
     ) {
         if (index_dirty_) {

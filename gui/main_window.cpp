@@ -14,6 +14,7 @@
 #include <QDesktopServices>
 #include <QUrl>
 #include <QComboBox>
+#include <QFileInfo>
 #include <QListWidget>
 #include <QLabel>
 #include <QElapsedTimer>
@@ -308,10 +309,30 @@ void MainWindow::AttachFiles() {
         return;
 
     for (const auto& path : dialog.selectedFiles()) {
-        try {
-            fs_.AttachFile(current_path_, std::filesystem::u8path(path.toStdString()));
-        } catch (const std::exception& e) {
-            QMessageBox::warning(this, "Ошибка", path + "\n" + QString::fromUtf8(e.what()));
+        QInputDialog name_dialog(this);
+        name_dialog.setWindowTitle("Прикрепить как");
+        name_dialog.setLabelText(
+            "Физический файл:\n" + path +
+            "\n\nИмя виртуального файла:"
+        );
+        name_dialog.setTextValue(QFileInfo(path).fileName());
+        name_dialog.setOkButtonText("Прикрепить");
+        name_dialog.setCancelButtonText("Отмена");
+        name_dialog.resize(500, 150);
+
+        while (name_dialog.exec()) {
+            try {
+                fs_.AttachFile(
+                    current_path_,
+                    std::filesystem::u8path(path.toStdString()),
+                    name_dialog.textValue().toStdString()
+                );
+                break;
+            } catch (const std::exception& e) {
+                QMessageBox::warning(
+                    this, "Ошибка", QString::fromUtf8(e.what())
+                );
+            }
         }
     }
 

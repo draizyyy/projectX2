@@ -1,22 +1,9 @@
 #pragma once
-
-#include <string>
+#include "path_collection.h"
 #include <memory>
-#include "tree_lib/ternary_tree.h"
+#include <string>
 
 struct IndexEntry {
     std::string name;
-    std::shared_ptr<TernaryTree<std::string>> paths;
-
-    bool operator<(const IndexEntry& other) const {
-        return name < other.name;
-    }
-
-    bool operator>(const IndexEntry& other) const {
-        return name > other.name;
-    }
-
-    bool operator==(const IndexEntry& other) const {
-        return name == other.name;
-    }
+    std::shared_ptr<PathCollection> paths;
 };

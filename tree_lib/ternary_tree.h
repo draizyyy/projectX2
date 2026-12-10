@@ -5,6 +5,7 @@
 #include <memory>
 #include <utility>
 #include <optional>
+#include <functional>
 #include <iostream>
 #include <sstream>
 #include <string>
@@ -18,7 +19,7 @@ enum class TraversalOrder {
 template <typename T>
 class TreeSerializer;
 
-template <typename T>
+template <typename T, typename Compare = std::less<T>>
 class TernaryTree {
 private:
     friend class TreeSerializer<T>;
@@ -36,6 +37,14 @@ private:
         Node(T k1, T k2) : first_key(std::move(k1)),second_key(std::move(k2)) {}
     };
 
+    static bool Less(const T& a, const T& b) {
+        return Compare{}(a, b);
+    }
+
+    static bool Equal(const T& a, const T& b) {
+        return !Less(a, b) && !Less(b, a);
+    }
+
     std::shared_ptr<Node> root_;
     std::size_t size_ = 0;
 
@@ -43,10 +52,10 @@ private:
         std::shared_ptr<Node> left_new = nullptr, std::shared_ptr<Node> right_new = nullptr) 
     {
         T keys[3] = {current->first_key, *current->second_key, new_key};
-        if (keys[1] > keys[2]) {
+        if (Less(keys[2], keys[1])) {
             std::swap(keys[1], keys[2]);
         }
-        if (keys[0] > keys[1]) {
+        if (Less(keys[1], keys[0])) {
             std::swap(keys[0], keys[1]);
         }   
 
@@ -56,12 +65,12 @@ private:
 
         std::shared_ptr<Node> children[4];
 
-        if (new_key < current->first_key) {
+        if (Less(new_key, current->first_key)) {
             children[0] = std::move(left_new);
             children[1] = std::move(right_new);
             children[2] = std::move(current->middle);
             children[3] = std::move(current->right);
-        } else if (new_key < *current->second_key) {
+        } else if (Less(new_key, *current->second_key)) {
             children[0] = std::move(current->left);
             children[1] = std::move(left_new);
             children[2] = std::move(right_new);
@@ -87,13 +96,13 @@ private:
     }
 
     std::shared_ptr<Node> InsertRecursive(std::shared_ptr<Node>& current, T value) {
-        if (value == current->first_key || (current->second_key && value == *current->second_key)) {
+        if (Equal(value, current->first_key) || (current->second_key && Equal(value, *current->second_key))) {
             return nullptr;
         }
         if (!current->left) {
             size_++;
             if (!current->second_key) {
-                if (value < current->first_key) {
+                if (Less(value, current->first_key)) {
                     current->second_key = std::move(current->first_key);
                     current->first_key = std::move(value);
                 } else {
@@ -108,9 +117,9 @@ private:
         
         std::shared_ptr<Node> promoted = nullptr;
 
-        if (value < current->first_key) {
+        if (Less(value, current->first_key)) {
             promoted = InsertRecursive(current->left, value);
-        } else if (current->second_key && value < *current->second_key) {
+        } else if (current->second_key && Less(value, *current->second_key)) {
             promoted = InsertRecursive(current->middle, value);
         } else {
             promoted = InsertRecursive(current->right, value);
@@ -121,7 +130,7 @@ private:
         }
 
         if (!current->second_key) {
-            if (promoted->first_key < current->first_key) {
+            if (Less(promoted->first_key, current->first_key)) {
                 current->second_key = std::move(current->first_key);
                 current->first_key = std::move(promoted->first_key);
                 current->left = std::move(promoted->left);
@@ -139,10 +148,10 @@ private:
 
     const Node* FindNodeRecursive(const Node* current, const T& value) const {
         if (!current) return nullptr;
-        if (current->first_key == value || (current->second_key && *current->second_key == value))
+        if (Equal(current->first_key, value) || (current->second_key && Equal(*current->second_key, value)))
             return current;
-        if (value < current->first_key) return FindNodeRecursive(current->left.get(), value);
-        if (current->second_key && value < *current->second_key)
+        if (Less(value, current->first_key)) return FindNodeRecursive(current->left.get(), value);
+        if (current->second_key && Less(value, *current->second_key))
             return FindNodeRecursive(current->middle.get(), value);
         return FindNodeRecursive(current->right.get(), value);
     }
@@ -159,9 +168,9 @@ private:
 
     bool AreSubtreesEqual(const Node* a, const Node* b) const {
         if (!a || !b) return a == b;
-        if (!(a->first_key == b->first_key)) return false;
+        if (!(Equal(a->first_key, b->first_key))) return false;
         if (static_cast<bool>(a->second_key) != static_cast<bool>(b->second_key)) return false;
-        if (a->second_key && !(*a->second_key == *b->second_key)) return false;
+        if (a->second_key && !(Equal(*a->second_key, *b->second_key))) return false;
         return AreSubtreesEqual(a->left.get(), b->left.get())
             && AreSubtreesEqual(a->middle.get(), b->middle.get())
             && AreSubtreesEqual(a->right.get(), b->right.get());
@@ -407,14 +416,14 @@ private:
         bool found = false;
         bool is_second = false;
 
-        if (value == current->first_key) {
+        if (Equal(value, current->first_key)) {
             found = true;
-        } else if (current->second_key && value == *current->second_key) {
+        } else if (current->second_key && Equal(value, *current->second_key)) {
             found = true;
             is_second = true;
-        } else if (value < current->first_key) {
+        } else if (Less(value, current->first_key)) {
             child_index = 0;
-        } else if (current->second_key && value < *current->second_key) {
+        } else if (current->second_key && Less(value, *current->second_key)) {
             child_index = 1;
         } else {
             child_index = 2;
@@ -538,16 +547,16 @@ private:
                              std::optional<T> upper) const {
         if (!current) return true;
         const T& k1 = current->first_key;
-        if (lower && !(*lower < k1)) return false;
-        if (upper && !(k1 < *upper)) return false;
+        if (lower && !(Less(*lower, k1))) return false;
+        if (upper && !(Less(k1, *upper))) return false;
         if (!current->second_key) {
             return ValidateKeyOrder(current->left.get(), lower, k1)
                 && ValidateKeyOrder(current->right.get(), k1, upper);
         }
         const T& k2 = *current->second_key;
-        if (!(k1 < k2)) return false;
-        if (lower && !(*lower < k2)) return false;
-        if (upper && !(k2 < *upper)) return false;
+        if (!(Less(k1, k2))) return false;
+        if (lower && !(Less(*lower, k2))) return false;
+        if (upper && !(Less(k2, *upper))) return false;
         return ValidateKeyOrder(current->left.get(), lower, k1)
             && ValidateKeyOrder(current->middle.get(), k1, k2)
             && ValidateKeyOrder(current->right.get(), k2, upper);
@@ -614,7 +623,7 @@ public:
             return std::nullopt;
         }
 
-        if (node->first_key == value) {
+        if (Equal(node->first_key, value)) {
             return node->first_key;
         }
 

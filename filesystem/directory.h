@@ -2,7 +2,7 @@
 
 #include "directory_entry.h"
 #include "virtual_file.h"
-#include "tree_lib/ternary_tree.h"
+#include "tree_lib/tree_dict.h"
 
 #include <optional>
 #include <stdexcept>
@@ -11,7 +11,7 @@
 class Directory {
 private:
     std::string name_;
-    TernaryTree<DirectoryEntry> children_;
+    std::unique_ptr<IDict<std::string, DirectoryEntry>> children_ = MakeDict<std::string, DirectoryEntry>();
 
 public:
     Directory(std::string name) : name_(std::move(name)) {}
@@ -30,11 +30,11 @@ public:
     }
 
     bool Contains(const std::string& name) const {
-        return children_.Contains({name, nullptr, nullptr});
+        return children_->Contains(name);
     }
 
     std::optional<DirectoryEntry> Find(const std::string& name) const {
-        return children_.Find({name, nullptr, nullptr});
+        return children_->Find(name);
     }
 
     void AddFile(std::shared_ptr<VirtualFile> file) {
@@ -46,7 +46,7 @@ public:
             throw std::invalid_argument("Имя уже занято");
         }
 
-        children_.Insert({file->GetName(), file, nullptr});
+        children_->Insert(file->GetName(), {file->GetName(), file, nullptr});
     }
 
     void AddDirectory(std::shared_ptr<Directory> directory) {
@@ -58,23 +58,23 @@ public:
             throw std::invalid_argument("Имя уже занято");
         }
 
-        children_.Insert({directory->GetName(), nullptr, directory});
+        children_->Insert(directory->GetName(), {directory->GetName(), nullptr, directory});
     }
 
     bool Remove(const std::string& name) {
-        return children_.Remove({name, nullptr, nullptr});
+        return children_->Remove(name);
     }
 
     template <typename Func>
     void ForEach(Func&& func) const {
-        children_.ForEach(std::forward<Func>(func));
+        children_->ForEach([&](const std::string&, const DirectoryEntry& entry) { func(entry); });
     }
 
     std::size_t GetCount() const {
-        return children_.size();
+        return children_->size();
     }
 
     bool IsEmpty() const {
-        return children_.empty();
+        return children_->empty();
     }
 };
