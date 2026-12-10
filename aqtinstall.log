@@ -1,0 +1,336 @@
+2026-12-09 20:29:24,697 - aqt.helper - DEBUG - helper 18820 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/Updates.xml.sha256
+2026-12-09 20:29:26,255 - aqt.helper - DEBUG - helper 18820 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152_wasm/Updates.xml.sha256
+2026-12-09 20:29:43,260 - aqt.main - INFO - installer 15556 aqtinstall(aqt) v3.3.0 on Python 3.13.2 [CPython MSC v.1942 64 bit (AMD64)]
+2026-12-09 20:29:43,262 - aqt.helper - DEBUG - helper 15556 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/Updates.xml.sha256
+2026-12-09 20:29:45,814 - aqt.helper - DEBUG - helper 12292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtbase-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:45,817 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtactiveqt-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:45,820 - aqt.helper - DEBUG - helper 23292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qttranslations-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:45,831 - aqt.helper - DEBUG - helper 21232 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtsvg-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:46,680 - aqt.helper - INFO - helper 17704 Downloading qtactiveqt...
+2026-12-09 20:29:46,681 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtactiveqt-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:46,702 - aqt.helper - INFO - helper 21232 Downloading qtsvg...
+ions...
+2026-12-09 20:29:46,702 - aqt.helper - INFO - helper 12292 Downloading qtbase...
+2026-12-09 20:29:46,703 - aqt.installer - DEBUG - installer 23292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qttranslations-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:46,703 - aqt.installer - DEBUG - installer 12292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtbase-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:46,703 - aqt.installer - DEBUG - installer 21232 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtsvg-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:47,518 - aqt.helper - DEBUG - helper 17704 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtactiveqt-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:47,518 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:29:47,546 - aqt.helper - DEBUG - helper 12292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtbase-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:47,547 - aqt.helper - INFO - helper 12292 Redirected: mirror.maeen.sa
+2026-12-09 20:29:47,562 - aqt.helper - DEBUG - helper 23292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qttranslations-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:47,562 - aqt.helper - INFO - helper 23292 Redirected: mirror.maeen.sa
+2026-12-09 20:29:47,564 - aqt.helper - DEBUG - helper 21232 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtsvg-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:47,564 - aqt.helper - INFO - helper 21232 Redirected: mirror.maeen.sa
+2026-12-09 20:29:50,300 - aqt.installer - INFO - installer 21232 Finished installation of qtsvg-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 4.47279730
+2026-12-09 20:29:50,321 - aqt.helper - DEBUG - helper 21232 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtdeclarative-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:50,904 - aqt.installer - INFO - installer 17704 Finished installation of qtactiveqt-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 5.09088520
+2026-12-09 20:29:50,922 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtmultimedia-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:51,267 - aqt.helper - INFO - helper 21232 Downloading qtdeclarative...
+2026-12-09 20:29:51,267 - aqt.installer - DEBUG - installer 21232 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtdeclarative-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:51,871 - aqt.helper - INFO - helper 17704 Downloading qtmultimedia...
+2026-12-09 20:29:51,872 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtmultimedia-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:52,222 - aqt.helper - DEBUG - helper 21232 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtdeclarative-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:52,222 - aqt.helper - INFO - helper 21232 Redirected: mirror.maeen.sa
+2026-12-09 20:29:52,586 - aqt.helper - DEBUG - helper 17704 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtmultimedia-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:52,586 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:29:55,602 - aqt.installer - INFO - installer 17704 Finished installation of qtmultimedia-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 4.68299360
+2026-12-09 20:29:55,624 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwinextras-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:55,626 - aqt.installer - INFO - installer 23292 Finished installation of qttranslations-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 9.80964460
+2026-12-09 20:29:55,644 - aqt.helper - DEBUG - helper 23292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtgraphicaleffects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:29:56,659 - aqt.helper - INFO - helper 23292 Downloading qtgraphicaleffects...
+2026-12-09 20:29:56,659 - aqt.helper - INFO - helper 17704 Downloading qtwinextras...
+2026-12-09 20:29:56,660 - aqt.installer - DEBUG - installer 23292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtgraphicaleffects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:56,660 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwinextras-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:57,830 - aqt.helper - DEBUG - helper 23292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtgraphicaleffects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:57,830 - aqt.helper - DEBUG - helper 17704 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwinextras-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:29:57,830 - aqt.helper - INFO - helper 23292 Redirected: mirror.maeen.sa
+2026-12-09 20:29:57,830 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:30:01,084 - aqt.installer - INFO - installer 23292 Finished installation of qtgraphicaleffects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 5.44345570
+2026-12-09 20:30:01,107 - aqt.helper - DEBUG - helper 23292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qttools-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:02,501 - aqt.installer - INFO - installer 17704 Finished installation of qtwinextras-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 6.88049060
+2026-12-09 20:30:02,519 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtimageformats-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:02,635 - aqt.helper - INFO - helper 23292 Downloading qttools...
+2026-12-09 20:30:02,635 - aqt.installer - DEBUG - installer 23292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qttools-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:03,470 - aqt.helper - INFO - helper 17704 Downloading qtimageformats...
+2026-12-09 20:30:03,470 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtimageformats-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:03,611 - aqt.helper - DEBUG - helper 23292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qttools-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:03,612 - aqt.helper - INFO - helper 23292 Redirected: mirror.maeen.sa
+2026-12-09 20:30:04,567 - aqt.helper - DEBUG - helper 17704 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtimageformats-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:04,568 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:30:09,331 - aqt.installer - INFO - installer 17704 Finished installation of qtimageformats-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 6.81483320
+2026-12-09 20:30:09,352 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtsensors-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:10,464 - aqt.helper - INFO - helper 17704 Downloading qtsensors...
+2026-12-09 20:30:10,465 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtsensors-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:10,944 - aqt.installer - INFO - installer 21232 Finished installation of qtdeclarative-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 20.62960190
+2026-12-09 20:30:10,966 - aqt.helper - DEBUG - helper 21232 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebchannel-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:11,517 - aqt.helper - DEBUG - helper 17704 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtsensors-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:11,517 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:30:11,978 - aqt.helper - INFO - helper 21232 Downloading qtwebchannel...
+2026-12-09 20:30:11,978 - aqt.installer - DEBUG - installer 21232 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebchannel-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:12,774 - aqt.helper - DEBUG - helper 21232 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebchannel-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:12,774 - aqt.helper - INFO - helper 21232 Redirected: mirror.maeen.sa
+2026-12-09 20:30:13,665 - aqt.installer - INFO - installer 17704 Finished installation of qtsensors-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 4.31686730
+2026-12-09 20:30:13,689 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebsockets-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:14,327 - aqt.installer - INFO - installer 21232 Finished installation of qtwebchannel-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 3.36533310
+2026-12-09 20:30:14,345 - aqt.helper - DEBUG - helper 21232 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtlocation-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:14,482 - aqt.helper - INFO - helper 17704 Downloading qtwebsockets...
+2026-12-09 20:30:14,483 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebsockets-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:15,216 - aqt.helper - INFO - helper 21232 Downloading qtlocation...
+2026-12-09 20:30:15,216 - aqt.installer - DEBUG - installer 21232 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtlocation-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:15,227 - aqt.helper - DEBUG - helper 17704 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebsockets-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:15,227 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:30:16,013 - aqt.helper - DEBUG - helper 21232 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtlocation-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:16,013 - aqt.helper - INFO - helper 21232 Redirected: mirror.maeen.sa
+2026-12-09 20:30:17,044 - aqt.installer - INFO - installer 12292 Finished installation of qtbase-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 31.23303060
+2026-12-09 20:30:17,074 - aqt.helper - DEBUG - helper 12292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtconnectivity-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:17,083 - aqt.installer - INFO - installer 17704 Finished installation of qtwebsockets-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 3.39754500
+2026-12-09 20:30:17,105 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtserialport-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:18,008 - aqt.helper - INFO - helper 12292 Downloading qtconnectivity...
+2026-12-09 20:30:18,008 - aqt.helper - INFO - helper 17704 Downloading qtserialport...
+2026-12-09 20:30:18,008 - aqt.installer - DEBUG - installer 12292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtconnectivity-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:18,008 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtserialport-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:18,753 - aqt.helper - DEBUG - helper 17704 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtserialport-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:18,753 - aqt.helper - DEBUG - helper 12292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtconnectivity-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:18,753 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:30:18,754 - aqt.helper - INFO - helper 12292 Redirected: mirror.maeen.sa
+2026-12-09 20:30:20,297 - aqt.installer - INFO - installer 21232 Finished installation of qtlocation-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 5.95568710
+2026-12-09 20:30:20,320 - aqt.helper - DEBUG - helper 21232 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtquickcontrols2-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:20,347 - aqt.installer - INFO - installer 17704 Finished installation of qtserialport-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 3.24472620
+2026-12-09 20:30:20,364 - aqt.helper - DEBUG - helper 17704 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtquickcontrols-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:21,171 - aqt.helper - INFO - helper 21232 Downloading qtquickcontrols2...
+2026-12-09 20:30:21,171 - aqt.installer - DEBUG - installer 21232 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtquickcontrols2-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:21,191 - aqt.helper - INFO - helper 17704 Downloading qtquickcontrols...
+2026-12-09 20:30:21,191 - aqt.installer - DEBUG - installer 17704 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtquickcontrols-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:22,012 - aqt.helper - DEBUG - helper 21232 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtquickcontrols2-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:22,012 - aqt.helper - INFO - helper 17704 Redirected: mirror.maeen.sa
+2026-12-09 20:30:22,012 - aqt.helper - INFO - helper 21232 Redirected: mirror.maeen.sa
+2026-12-09 20:30:24,042 - aqt.installer - INFO - installer 12292 Finished installation of qtconnectivity-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 6.97156230
+2026-12-09 20:30:24,062 - aqt.helper - DEBUG - helper 12292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebview-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:24,909 - aqt.helper - INFO - helper 12292 Downloading qtwebview...
+2026-12-09 20:30:24,909 - aqt.installer - DEBUG - installer 12292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebview-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:26,386 - aqt.helper - DEBUG - helper 12292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtwebview-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:26,386 - aqt.helper - INFO - helper 12292 Redirected: mirror.maeen.sa
+2026-12-09 20:30:26,603 - aqt.installer - INFO - installer 17704 Finished installation of qtquickcontrols-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 6.24180930
+2026-12-09 20:30:27,463 - aqt.helper - DEBUG - helper 23612 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtscxml-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:28,723 - aqt.helper - INFO - helper 23612 Downloading qtscxml...
+2026-12-09 20:30:28,723 - aqt.installer - DEBUG - installer 23612 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtscxml-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:28,796 - aqt.installer - INFO - installer 12292 Finished installation of qtwebview-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 4.73717630
+2026-12-09 20:30:28,813 - aqt.helper - DEBUG - helper 12292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtserialbus-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:29,745 - aqt.helper - DEBUG - helper 23612 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtscxml-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:29,745 - aqt.helper - INFO - helper 23612 Redirected: mirror.maeen.sa
+2026-12-09 20:30:29,746 - aqt.helper - INFO - helper 12292 Downloading qtserialbus...
+2026-12-09 20:30:29,747 - aqt.installer - DEBUG - installer 12292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtserialbus-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:30,174 - aqt.installer - INFO - installer 21232 Finished installation of qtquickcontrols2-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 9.85869480
+2026-12-09 20:30:30,195 - aqt.helper - DEBUG - helper 21232 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qt3d-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:30,488 - aqt.helper - DEBUG - helper 12292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtserialbus-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:30,488 - aqt.helper - INFO - helper 12292 Redirected: mirror.maeen.sa
+2026-12-09 20:30:30,948 - aqt.installer - INFO - installer 23292 Finished installation of qttools-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 29.84466130
+2026-12-09 20:30:30,969 - aqt.helper - DEBUG - helper 23292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtxmlpatterns-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:30,975 - aqt.helper - INFO - helper 21232 Downloading qt3d...
+2026-12-09 20:30:30,975 - aqt.installer - DEBUG - installer 21232 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qt3d-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:31,759 - aqt.helper - INFO - helper 23292 Downloading qtxmlpatterns...
+2026-12-09 20:30:31,759 - aqt.installer - DEBUG - installer 23292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtxmlpatterns-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:31,768 - aqt.helper - DEBUG - helper 21232 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qt3d-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:31,768 - aqt.helper - INFO - helper 21232 Redirected: mirror.maeen.sa
+2026-12-09 20:30:32,289 - aqt.installer - INFO - installer 12292 Finished installation of qtserialbus-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 3.47964060
+2026-12-09 20:30:32,308 - aqt.helper - DEBUG - helper 12292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtspeech-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:32,552 - aqt.helper - DEBUG - helper 23292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtxmlpatterns-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:32,552 - aqt.helper - INFO - helper 23292 Redirected: mirror.maeen.sa
+2026-12-09 20:30:32,942 - aqt.installer - INFO - installer 23612 Finished installation of qtscxml-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 5.48169000
+2026-12-09 20:30:32,959 - aqt.helper - DEBUG - helper 23612 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtgamepad-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:33,045 - aqt.helper - INFO - helper 12292 Downloading qtspeech...
+2026-12-09 20:30:33,045 - aqt.installer - DEBUG - installer 12292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtspeech-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:33,737 - aqt.helper - INFO - helper 23612 Downloading qtgamepad...
+2026-12-09 20:30:33,737 - aqt.installer - DEBUG - installer 23612 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtgamepad-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:33,973 - aqt.helper - DEBUG - helper 12292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtspeech-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:33,973 - aqt.helper - INFO - helper 12292 Redirected: mirror.maeen.sa
+2026-12-09 20:30:34,628 - aqt.helper - DEBUG - helper 23612 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtgamepad-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:34,628 - aqt.helper - INFO - helper 23612 Redirected: mirror.maeen.sa
+2026-12-09 20:30:36,144 - aqt.installer - INFO - installer 12292 Finished installation of qtspeech-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 3.83926770
+2026-12-09 20:30:36,169 - aqt.helper - DEBUG - helper 12292 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtremoteobjects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z.sha256
+2026-12-09 20:30:36,691 - aqt.installer - INFO - installer 23612 Finished installation of qtgamepad-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 3.73537830
+2026-12-09 20:30:36,716 - aqt.helper - DEBUG - helper 23612 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602d3dcompiler_47-x64.7z.sha256
+2026-12-09 20:30:36,841 - aqt.installer - INFO - installer 21232 Finished installation of qt3d-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 6.65006750
+2026-12-09 20:30:36,915 - aqt.helper - INFO - helper 12292 Downloading qtremoteobjects...
+2026-12-09 20:30:36,916 - aqt.installer - DEBUG - installer 12292 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtremoteobjects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:37,443 - aqt.helper - INFO - helper 23612 Downloading d3dcompiler_47...
+2026-12-09 20:30:37,443 - aqt.installer - DEBUG - installer 23612 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602d3dcompiler_47-x64.7z
+2026-12-09 20:30:37,632 - aqt.helper - DEBUG - helper 12292 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602qtremoteobjects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z
+2026-12-09 20:30:37,632 - aqt.helper - INFO - helper 12292 Redirected: mirror.maeen.sa
+2026-12-09 20:30:38,156 - aqt.helper - DEBUG - helper 23612 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602d3dcompiler_47-x64.7z
+2026-12-09 20:30:38,156 - aqt.helper - INFO - helper 23612 Redirected: mirror.maeen.sa
+2026-12-09 20:30:39,732 - aqt.installer - INFO - installer 12292 Finished installation of qtremoteobjects-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 3.56766830
+2026-12-09 20:30:39,892 - aqt.installer - INFO - installer 23292 Finished installation of qtxmlpatterns-Windows-Windows_10-MSVC2019-Windows-Windows_10-X86_64.7z in 8.92710850
+2026-12-09 20:30:40,981 - aqt.installer - INFO - installer 23612 Finished installation of d3dcompiler_47-x64.7z in 4.26842940
+2026-12-09 20:30:40,997 - aqt.helper - DEBUG - helper 23612 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602opengl32sw-64-mesa_12_0_rc2.7z.sha256
+2026-12-09 20:30:41,779 - aqt.helper - INFO - helper 23612 Downloading opengl32sw...
+2026-12-09 20:30:41,780 - aqt.installer - DEBUG - installer 23612 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602opengl32sw-64-mesa_12_0_rc2.7z
+2026-12-09 20:30:42,465 - aqt.helper - DEBUG - helper 23612 Asked to redirect(302) to: https://mirror.maeen.sa/qtproject/online/qtsdkrepository/windows_x86/desktop/qt5_5152/qt.qt5.5152.win64_msvc2019_64/5.15.2-0-202011130602opengl32sw-64-mesa_12_0_rc2.7z
+2026-12-09 20:30:42,466 - aqt.helper - INFO - helper 23612 Redirected: mirror.maeen.sa
+2026-12-09 20:30:50,691 - aqt.installer - INFO - installer 23612 Finished installation of opengl32sw-64-mesa_12_0_rc2.7z in 9.69702160
+2026-12-09 20:30:51,045 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\bin\qmake.exe
+2026-12-09 20:30:51,053 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\libEGL.prl
+2026-12-09 20:30:51,062 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\libEGLd.prl
+2026-12-09 20:30:51,069 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\libGLESv2.prl
+2026-12-09 20:30:51,077 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\libGLESv2d.prl
+2026-12-09 20:30:51,084 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DAnimation.prl
+2026-12-09 20:30:51,091 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DAnimationd.prl
+2026-12-09 20:30:51,100 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DCore.prl
+2026-12-09 20:30:51,107 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DCored.prl
+2026-12-09 20:30:51,116 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DExtras.prl
+2026-12-09 20:30:51,124 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DExtrasd.prl
+2026-12-09 20:30:51,132 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DInput.prl
+2026-12-09 20:30:51,140 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DInputd.prl
+2026-12-09 20:30:51,148 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DLogic.prl
+2026-12-09 20:30:51,155 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DLogicd.prl
+2026-12-09 20:30:51,163 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuick.prl
+2026-12-09 20:30:51,171 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickAnimation.prl
+2026-12-09 20:30:51,178 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickAnimationd.prl
+2026-12-09 20:30:51,186 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickd.prl
+2026-12-09 20:30:51,193 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickExtras.prl
+2026-12-09 20:30:51,201 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickExtrasd.prl
+2026-12-09 20:30:51,210 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickInput.prl
+2026-12-09 20:30:51,219 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickInputd.prl
+2026-12-09 20:30:51,228 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickRender.prl
+2026-12-09 20:30:51,236 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickRenderd.prl
+2026-12-09 20:30:51,243 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickScene2D.prl
+2026-12-09 20:30:51,250 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DQuickScene2Dd.prl
+2026-12-09 20:30:51,258 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DRender.prl
+2026-12-09 20:30:51,265 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt53DRenderd.prl
+2026-12-09 20:30:51,275 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AccessibilitySupport.prl
+2026-12-09 20:30:51,283 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AccessibilitySupportd.prl
+2026-12-09 20:30:51,292 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AxBase.prl
+2026-12-09 20:30:51,299 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AxBased.prl
+2026-12-09 20:30:51,309 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AxContainer.prl
+2026-12-09 20:30:51,318 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AxContainerd.prl
+2026-12-09 20:30:51,326 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AxServer.prl
+2026-12-09 20:30:51,334 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5AxServerd.prl
+2026-12-09 20:30:51,341 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Bluetooth.prl
+2026-12-09 20:30:51,348 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Bluetoothd.prl
+2026-12-09 20:30:51,356 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Bootstrap.prl
+2026-12-09 20:30:51,364 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Concurrent.prl
+2026-12-09 20:30:51,372 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Concurrentd.prl
+2026-12-09 20:30:51,379 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Core.prl
+2026-12-09 20:30:51,387 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Cored.prl
+2026-12-09 20:30:51,395 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5DBus.prl
+2026-12-09 20:30:51,403 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5DBusd.prl
+2026-12-09 20:30:51,411 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Designer.prl
+2026-12-09 20:30:51,419 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5DesignerComponents.prl
+2026-12-09 20:30:51,426 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5DesignerComponentsd.prl
+2026-12-09 20:30:51,434 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Designerd.prl
+2026-12-09 20:30:51,441 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5DeviceDiscoverySupport.prl
+2026-12-09 20:30:51,450 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5DeviceDiscoverySupportd.prl
+2026-12-09 20:30:51,457 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5EdidSupport.prl
+2026-12-09 20:30:51,465 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5EdidSupportd.prl
+2026-12-09 20:30:51,475 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5EglSupport.prl
+2026-12-09 20:30:51,484 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5EglSupportd.prl
+2026-12-09 20:30:51,493 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5EventDispatcherSupport.prl
+2026-12-09 20:30:51,500 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5EventDispatcherSupportd.prl
+2026-12-09 20:30:51,508 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5FbSupport.prl
+2026-12-09 20:30:51,517 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5FbSupportd.prl
+2026-12-09 20:30:51,530 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5FontDatabaseSupport.prl
+2026-12-09 20:30:51,542 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5FontDatabaseSupportd.prl
+2026-12-09 20:30:51,553 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Gamepad.prl
+2026-12-09 20:30:51,566 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Gamepadd.prl
+2026-12-09 20:30:51,575 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Gui.prl
+2026-12-09 20:30:51,582 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Guid.prl
+2026-12-09 20:30:51,594 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Help.prl
+2026-12-09 20:30:51,601 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Helpd.prl
+2026-12-09 20:30:51,609 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Location.prl
+2026-12-09 20:30:51,617 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Locationd.prl
+2026-12-09 20:30:51,624 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Multimedia.prl
+2026-12-09 20:30:51,634 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Multimediad.prl
+2026-12-09 20:30:51,642 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5MultimediaQuick.prl
+2026-12-09 20:30:51,649 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5MultimediaQuickd.prl
+2026-12-09 20:30:51,656 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5MultimediaWidgets.prl
+2026-12-09 20:30:51,664 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5MultimediaWidgetsd.prl
+2026-12-09 20:30:51,672 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Network.prl
+2026-12-09 20:30:51,681 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Networkd.prl
+2026-12-09 20:30:51,688 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Nfc.prl
+2026-12-09 20:30:51,697 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Nfcd.prl
+2026-12-09 20:30:51,704 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5OpenGL.prl
+2026-12-09 20:30:51,713 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5OpenGLd.prl
+2026-12-09 20:30:51,720 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5OpenGLExtensions.prl
+2026-12-09 20:30:51,727 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5OpenGLExtensionsd.prl
+2026-12-09 20:30:51,735 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PacketProtocol.prl
+2026-12-09 20:30:51,744 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PacketProtocold.prl
+2026-12-09 20:30:51,751 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PlatformCompositorSupport.prl
+2026-12-09 20:30:51,758 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PlatformCompositorSupportd.prl
+2026-12-09 20:30:51,766 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Positioning.prl
+2026-12-09 20:30:51,774 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Positioningd.prl
+2026-12-09 20:30:51,781 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PositioningQuick.prl
+2026-12-09 20:30:51,790 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PositioningQuickd.prl
+2026-12-09 20:30:51,798 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PrintSupport.prl
+2026-12-09 20:30:51,809 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5PrintSupportd.prl
+2026-12-09 20:30:51,817 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Qml.prl
+2026-12-09 20:30:51,824 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Qmld.prl
+2026-12-09 20:30:51,833 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QmlDebug.prl
+2026-12-09 20:30:51,841 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QmlDebugd.prl
+2026-12-09 20:30:51,850 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QmlDevTools.prl
+2026-12-09 20:30:51,859 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QmlModels.prl
+2026-12-09 20:30:51,866 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QmlModelsd.prl
+2026-12-09 20:30:51,875 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QmlWorkerScript.prl
+2026-12-09 20:30:51,883 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QmlWorkerScriptd.prl
+2026-12-09 20:30:51,890 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Quick.prl
+2026-12-09 20:30:51,898 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickControls2.prl
+2026-12-09 20:30:51,905 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickControls2d.prl
+2026-12-09 20:30:51,913 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Quickd.prl
+2026-12-09 20:30:51,924 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickParticles.prl
+2026-12-09 20:30:51,932 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickParticlesd.prl
+2026-12-09 20:30:51,940 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickShapes.prl
+2026-12-09 20:30:51,948 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickShapesd.prl
+2026-12-09 20:30:51,957 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickTemplates2.prl
+2026-12-09 20:30:51,965 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickTemplates2d.prl
+2026-12-09 20:30:51,971 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickTest.prl
+2026-12-09 20:30:51,979 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickTestd.prl
+2026-12-09 20:30:51,986 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickWidgets.prl
+2026-12-09 20:30:51,994 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5QuickWidgetsd.prl
+2026-12-09 20:30:52,002 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5RemoteObjects.prl
+2026-12-09 20:30:52,010 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5RemoteObjectsd.prl
+2026-12-09 20:30:52,018 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Scxml.prl
+2026-12-09 20:30:52,026 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Scxmld.prl
+2026-12-09 20:30:52,033 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Sensors.prl
+2026-12-09 20:30:52,040 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Sensorsd.prl
+2026-12-09 20:30:52,049 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5SerialBus.prl
+2026-12-09 20:30:52,056 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5SerialBusd.prl
+2026-12-09 20:30:52,063 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5SerialPort.prl
+2026-12-09 20:30:52,072 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5SerialPortd.prl
+2026-12-09 20:30:52,079 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Sql.prl
+2026-12-09 20:30:52,087 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Sqld.prl
+2026-12-09 20:30:52,095 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Svg.prl
+2026-12-09 20:30:52,102 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Svgd.prl
+2026-12-09 20:30:52,109 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Test.prl
+2026-12-09 20:30:52,117 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Testd.prl
+2026-12-09 20:30:52,124 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5TextToSpeech.prl
+2026-12-09 20:30:52,132 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5TextToSpeechd.prl
+2026-12-09 20:30:52,140 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5ThemeSupport.prl
+2026-12-09 20:30:52,147 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5ThemeSupportd.prl
+2026-12-09 20:30:52,155 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5UiTools.prl
+2026-12-09 20:30:52,164 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5UiToolsd.prl
+2026-12-09 20:30:52,171 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5VulkanSupport.prl
+2026-12-09 20:30:52,179 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5VulkanSupportd.prl
+2026-12-09 20:30:52,186 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WebChannel.prl
+2026-12-09 20:30:52,194 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WebChanneld.prl
+2026-12-09 20:30:52,201 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WebSockets.prl
+2026-12-09 20:30:52,208 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WebSocketsd.prl
+2026-12-09 20:30:52,216 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WebView.prl
+2026-12-09 20:30:52,224 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WebViewd.prl
+2026-12-09 20:30:52,231 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Widgets.prl
+2026-12-09 20:30:52,238 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Widgetsd.prl
+2026-12-09 20:30:52,247 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WindowsUIAutomationSupport.prl
+2026-12-09 20:30:52,256 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WindowsUIAutomationSupportd.prl
+2026-12-09 20:30:52,265 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WinExtras.prl
+2026-12-09 20:30:52,272 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5WinExtrasd.prl
+2026-12-09 20:30:52,280 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Xml.prl
+2026-12-09 20:30:52,288 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5Xmld.prl
+2026-12-09 20:30:52,295 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5XmlPatterns.prl
+2026-12-09 20:30:52,302 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\Qt5XmlPatternsd.prl
+2026-12-09 20:30:52,309 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\qtfreetype.prl
+2026-12-09 20:30:52,317 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\qtfreetyped.prl
+2026-12-09 20:30:52,324 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\qtlibpng.prl
+2026-12-09 20:30:52,331 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\qtlibpngd.prl
+2026-12-09 20:30:52,339 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\qtmain.prl
+2026-12-09 20:30:52,348 - aqt.updater - INFO - updater 15556 Patching D:\Qt\5.15.2\msvc2019_64\lib\qtmaind.prl
+2026-12-09 20:30:52,355 - aqt.main - INFO - installer 15556 Finished installation
+2026-12-09 20:30:52,356 - aqt.main - INFO - installer 15556 Time elapsed: 69.09525700 second
