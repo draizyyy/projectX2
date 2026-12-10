@@ -1,6 +1,6 @@
 #pragma once
 #include "idict.h"
-#include "ternary_tree.h"
+#include "tree_lib/ternary_tree.h"
 #include <memory>
 
 template <typename Key, typename Value>

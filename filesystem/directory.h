@@ -2,7 +2,7 @@
 
 #include "directory_entry.h"
 #include "virtual_file.h"
-#include "tree_lib/tree_dict.h"
+#include "dictionary/tree_dict.h"
 
 #include <optional>
 #include <stdexcept>

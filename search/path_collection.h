@@ -1,5 +1,5 @@
 #pragma once
-#include "tree_lib/tree_dict.h"
+#include "dictionary/tree_dict.h"
 #include <string>
 
 using AbsPath = std::string;

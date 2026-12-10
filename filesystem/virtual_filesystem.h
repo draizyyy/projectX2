@@ -1,6 +1,7 @@
 #pragma once
 
 #include "directory.h"
+#include "dictionary/tree_dict.h"
 #include "search/file_index.h"
 
 #include <sstream>

@@ -1,5 +1,5 @@
 #pragma once
-#include "tree_lib/tree_dict.h"
+#include "dictionary/tree_dict.h"
 #include "path_collection.h"
 #include <string>
 #include <memory>
